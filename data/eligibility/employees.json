@@ -1,0 +1,167 @@
+[
+  {
+    "employeeId": "TW-E01",
+    "employerId": "emp_tidewell",
+    "firstName": "Dana",
+    "lastName": "Whitfield",
+    "groupId": "tw-salaried",
+    "state": "GA",
+    "scheduledHoursPerWeek": 40,
+    "hireDate": "2026-10-12"
+  },
+  {
+    "employeeId": "TW-E02",
+    "employerId": "emp_tidewell",
+    "firstName": "Marco",
+    "lastName": "Ruiz",
+    "groupId": "tw-hourly-ft",
+    "state": "TX",
+    "scheduledHoursPerWeek": 36,
+    "hireDate": "2026-11-03"
+  },
+  {
+    "employeeId": "TW-E03",
+    "employerId": "emp_tidewell",
+    "firstName": "Priya",
+    "lastName": "Natarajan",
+    "groupId": "tw-executives",
+    "state": "IL",
+    "scheduledHoursPerWeek": 45,
+    "hireDate": "2027-01-18"
+  },
+  {
+    "employeeId": "TW-E04",
+    "employerId": "emp_tidewell",
+    "firstName": "Leon",
+    "lastName": "Fairbanks",
+    "groupId": "tw-hourly-pt",
+    "state": "GA",
+    "scheduledHoursPerWeek": 24,
+    "hireDate": "2026-09-01"
+  },
+  {
+    "employeeId": "TW-E05",
+    "employerId": "emp_tidewell",
+    "firstName": "Sam",
+    "lastName": "Okafor",
+    "groupId": "tw-drivers",
+    "state": "GA",
+    "scheduledHoursPerWeek": 40,
+    "hireDate": "2025-04-14"
+  },
+  {
+    "employeeId": "TW-E06",
+    "employerId": "emp_tidewell",
+    "firstName": "Riley",
+    "lastName": "Chen",
+    "groupId": "tw-hourly-ft",
+    "state": "IL",
+    "scheduledHoursPerWeek": 32,
+    "hireDate": "2027-03-01",
+    "previousEmployment": {
+      "start": "2024-05-06",
+      "end": "2026-12-18"
+    }
+  },
+  {
+    "employeeId": "BK-E01",
+    "employerId": "emp_brasa",
+    "firstName": "Lucía",
+    "lastName": "Herrera",
+    "groupId": "bk-hourly-ft",
+    "state": "CA",
+    "scheduledHoursPerWeek": 34,
+    "hireDate": "2026-08-17"
+  },
+  {
+    "employeeId": "BK-E02",
+    "employerId": "emp_brasa",
+    "firstName": "Owen",
+    "lastName": "Price",
+    "groupId": "bk-hourly-ft",
+    "state": "NV",
+    "scheduledHoursPerWeek": 31,
+    "hireDate": "2026-08-17"
+  },
+  {
+    "employeeId": "BK-E03",
+    "employerId": "emp_brasa",
+    "firstName": "Mia",
+    "lastName": "Castellano",
+    "groupId": "bk-hourly-pt",
+    "state": "AZ",
+    "scheduledHoursPerWeek": 22,
+    "hireDate": "2026-05-04"
+  },
+  {
+    "employeeId": "BK-E04",
+    "employerId": "emp_brasa",
+    "firstName": "Theo",
+    "lastName": "Grant",
+    "groupId": "bk-seasonal",
+    "state": "CA",
+    "scheduledHoursPerWeek": 38,
+    "hireDate": "2026-11-20"
+  },
+  {
+    "employeeId": "BK-E05",
+    "employerId": "emp_brasa",
+    "firstName": "Ana",
+    "lastName": "Duarte",
+    "groupId": "bk-salaried",
+    "state": "CA",
+    "scheduledHoursPerWeek": 45,
+    "hireDate": "2026-12-07"
+  },
+  {
+    "employeeId": "BK-E06",
+    "employerId": "emp_brasa",
+    "firstName": "Jordan",
+    "lastName": "Lee",
+    "groupId": "bk-hourly-ft",
+    "state": "NV",
+    "scheduledHoursPerWeek": null,
+    "hireDate": "2026-06-08",
+    "notes": "Variable hours. Averaged 31 hours per week from June 8, 2026 to the end of the year."
+  },
+  {
+    "employeeId": "OP-E01",
+    "employerId": "emp_orchard",
+    "firstName": "Grace",
+    "lastName": "Molina",
+    "groupId": "op-full-time",
+    "state": "TX",
+    "scheduledHoursPerWeek": 32,
+    "hireDate": "2026-11-16"
+  },
+  {
+    "employeeId": "OP-E02",
+    "employerId": "emp_orchard",
+    "firstName": "Henry",
+    "lastName": "Tran",
+    "groupId": "op-full-time",
+    "state": "TX",
+    "scheduledHoursPerWeek": 30,
+    "hireDate": "2026-12-01"
+  },
+  {
+    "employeeId": "OP-E03",
+    "employerId": "emp_orchard",
+    "firstName": "Isabel",
+    "lastName": "Ford",
+    "groupId": "op-associate-dentist",
+    "state": "TX",
+    "scheduledHoursPerWeek": 40,
+    "hireDate": "2027-01-04"
+  },
+  {
+    "employeeId": "OP-E04",
+    "employerId": "emp_orchard",
+    "firstName": "Kai",
+    "lastName": "Patel",
+    "groupId": "op-part-time",
+    "state": "TX",
+    "scheduledHoursPerWeek": 20,
+    "hireDate": "2026-07-13"
+  }
+]

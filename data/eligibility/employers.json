@@ -1,0 +1,96 @@
+[
+  {
+    "id": "emp_tidewell",
+    "name": "Tidewell Logistics",
+    "industry": "Freight and warehousing",
+    "states": [
+      "GA",
+      "IL",
+      "TX"
+    ],
+    "employeeGroups": [
+      {
+        "id": "tw-salaried",
+        "name": "Salaried employees",
+        "description": "Office, dispatch and management staff paid a salary."
+      },
+      {
+        "id": "tw-hourly-ft",
+        "name": "Full-time hourly employees",
+        "description": "Warehouse and yard staff paid by the hour."
+      },
+      {
+        "id": "tw-hourly-pt",
+        "name": "Part-time hourly employees",
+        "description": "Warehouse and yard staff on reduced schedules."
+      },
+      {
+        "id": "tw-drivers",
+        "name": "Union drivers",
+        "description": "Drivers represented by Local 418."
+      },
+      {
+        "id": "tw-executives",
+        "name": "Executives",
+        "description": "Vice presidents and above."
+      }
+    ]
+  },
+  {
+    "id": "emp_brasa",
+    "name": "Brasa Kitchens",
+    "industry": "Restaurants",
+    "states": [
+      "CA",
+      "NV",
+      "AZ"
+    ],
+    "employeeGroups": [
+      {
+        "id": "bk-salaried",
+        "name": "Salaried managers",
+        "description": "General managers, kitchen managers and office staff."
+      },
+      {
+        "id": "bk-hourly-ft",
+        "name": "Full-time hourly employees",
+        "description": "Kitchen and floor staff paid by the hour."
+      },
+      {
+        "id": "bk-hourly-pt",
+        "name": "Part-time hourly employees",
+        "description": "Kitchen and floor staff on reduced schedules."
+      },
+      {
+        "id": "bk-seasonal",
+        "name": "Seasonal employees",
+        "description": "Hired for the summer or holiday season."
+      }
+    ]
+  },
+  {
+    "id": "emp_orchard",
+    "name": "Orchard & Pike Dental",
+    "industry": "Dental practice",
+    "states": [
+      "TX"
+    ],
+    "employeeGroups": [
+      {
+        "id": "op-full-time",
+        "name": "Full-time staff",
+        "description": "Hygienists, assistants and front-office staff."
+      },
+      {
+        "id": "op-part-time",
+        "name": "Part-time staff",
+        "description": "Hygienists, assistants and front-office staff on reduced schedules."
+      },
+      {
+        "id": "op-associate-dentist",
+        "name": "Associate dentists",
+        "description": "Dentists employed by the practice."
+      }
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "employee_id": [
+    "Employee ID",
+    "Emp #",
+    "ID"
+  ],
+  "first_name": [
+    "First Name",
+    "First"
+  ],
+  "last_name": [
+    "Last Name",
+    "Last"
+  ],
+  "date_of_birth": [
+    "DOB",
+    "Date of Birth"
+  ],
+  "gender": [
+    "Gender",
+    "Sex"
+  ],
+  "zip": [
+    "Zip",
+    "ZIP Code"
+  ],
+  "salary_annual": [
+    "Annual Salary"
+  ],
+  "coverage_tier": [
+    "Coverage Tier",
+    "Tier",
+    "Coverage"
+  ],
+  "hire_date": [
+    "Hire Date"
+  ]
+}

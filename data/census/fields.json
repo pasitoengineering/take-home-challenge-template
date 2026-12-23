@@ -1,0 +1,84 @@
+[
+  {
+    "key": "employee_id",
+    "label": "Employee ID",
+    "type": "string",
+    "requiredForQuote": true
+  },
+  {
+    "key": "first_name",
+    "label": "First name",
+    "type": "string",
+    "requiredForQuote": false
+  },
+  {
+    "key": "last_name",
+    "label": "Last name",
+    "type": "string",
+    "requiredForQuote": false
+  },
+  {
+    "key": "date_of_birth",
+    "label": "Date of birth",
+    "type": "date",
+    "requiredForQuote": true
+  },
+  {
+    "key": "gender",
+    "label": "Gender",
+    "type": "enum",
+    "values": [
+      "M",
+      "F",
+      "X"
+    ],
+    "requiredForQuote": true
+  },
+  {
+    "key": "zip",
+    "label": "ZIP code",
+    "type": "string",
+    "requiredForQuote": true
+  },
+  {
+    "key": "salary_annual",
+    "label": "Annual salary",
+    "type": "number",
+    "requiredForQuote": false
+  },
+  {
+    "key": "coverage_tier",
+    "label": "Coverage tier",
+    "type": "enum",
+    "values": [
+      "EE",
+      "ES",
+      "EC",
+      "FAM"
+    ],
+    "requiredForQuote": true
+  },
+  {
+    "key": "hire_date",
+    "label": "Hire date",
+    "type": "date",
+    "requiredForQuote": false
+  },
+  {
+    "key": "relationship",
+    "label": "Relationship",
+    "type": "enum",
+    "values": [
+      "employee",
+      "spouse",
+      "child"
+    ],
+    "requiredForQuote": false
+  },
+  {
+    "key": "employee_ref",
+    "label": "Employee reference",
+    "type": "string",
+    "requiredForQuote": false
+  }
+]

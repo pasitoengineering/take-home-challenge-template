@@ -1,0 +1,122 @@
+{
+  "employer": "Pasito",
+  "planYear": 2027,
+  "openEnrollment": {
+    "start": "2026-11-02",
+    "end": "2026-11-20",
+    "coverageStart": "2027-01-01"
+  },
+  "newHires": {
+    "enrollWithinDays": 30,
+    "coverageStart": "First of the month after the hire date"
+  },
+  "payPeriodsPerYear": 26,
+  "coverageTiers": {
+    "EE": "Employee only",
+    "ES": "Employee + spouse",
+    "EC": "Employee + child(ren)",
+    "FAM": "Family"
+  },
+  "offerings": [
+    {
+      "category": "medical",
+      "planName": "Northpine Gold PPO 2027",
+      "documentId": "doc-np-gold-ppo-2027",
+      "employeeCostPerPaycheck": {
+        "EE": 48.0,
+        "ES": 132.5,
+        "EC": 118.0,
+        "FAM": 196.0
+      }
+    },
+    {
+      "category": "medical",
+      "planName": "Northpine Silver HMO 2027",
+      "documentId": "doc-np-silver-hmo-2027",
+      "employeeCostPerPaycheck": {
+        "EE": 22.0,
+        "ES": 74.0,
+        "EC": 66.5,
+        "FAM": 118.0
+      }
+    },
+    {
+      "category": "medical",
+      "planName": "Northpine HSA Companion HDHP 2027",
+      "documentId": "doc-np-hsa-2027",
+      "employeeCostPerPaycheck": {
+        "EE": 0.0,
+        "ES": 38.0,
+        "EC": 32.0,
+        "FAM": 64.0
+      },
+      "employerHsaContributionPerYear": {
+        "EE": 750,
+        "ES": 1500,
+        "EC": 1500,
+        "FAM": 1500
+      }
+    },
+    {
+      "category": "dental",
+      "planName": "Copperleaf Dental Basic",
+      "documentId": "doc-cl-dental-2027",
+      "employeeCostPerPaycheck": {
+        "EE": 3.0,
+        "ES": 7.5,
+        "EC": 8.5,
+        "FAM": 13.0
+      }
+    },
+    {
+      "category": "dental",
+      "planName": "Copperleaf Dental Plus",
+      "documentId": "doc-cl-dental-2027",
+      "employeeCostPerPaycheck": {
+        "EE": 4.5,
+        "ES": 11.0,
+        "EC": 12.5,
+        "FAM": 19.0
+      }
+    },
+    {
+      "category": "dental",
+      "planName": "Copperleaf Dental Premier",
+      "documentId": "doc-cl-dental-2027",
+      "employeeCostPerPaycheck": {
+        "EE": 7.0,
+        "ES": 16.5,
+        "EC": 18.0,
+        "FAM": 27.5
+      }
+    },
+    {
+      "category": "vision",
+      "planName": "Northpine ClearView Vision 2027",
+      "documentId": "doc-np-vision-2027",
+      "employeeCostPerPaycheck": {
+        "EE": 1.5,
+        "ES": 3.0,
+        "EC": 3.25,
+        "FAM": 4.75
+      }
+    },
+    {
+      "category": "life",
+      "planName": "Northpine Group Term Life 2027",
+      "documentId": "doc-np-life-2027",
+      "employeeCostPerPaycheck": {
+        "EE": 0.0
+      }
+    },
+    {
+      "category": "disability",
+      "planName": "Copperleaf Long-Term Disability 2027",
+      "documentId": "doc-cl-ltd-2027",
+      "employeeCostPerPaycheck": {
+        "EE": 0.0
+      }
+    }
+  ],
+  "contact": "benefits@pasito.example"
+}

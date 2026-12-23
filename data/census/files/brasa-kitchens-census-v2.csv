@@ -1,0 +1,59 @@
+Emp #,First Name,Last Name,Date of Birth,Sex,Salary,Coverage,Hire Date
+BK-100,Sofía,Jiménez,08/28/1982,M,3608,Emp + Child(ren),06/13/2015
+BK-101,Lucía,López,10/03/1968,F,4548,Family,10/13/2019
+BK-102,Blake,Nguyen,10/21/1979,F,4453,Emp + Spouse,09/19/2023
+BK-103,Núria,Peña,17-Sep-72,M,6101,Employee Only,05/02/2016
+BK-104,María,Ramírez,11/12/1977,X,5966,Employee Only,02/03/2019
+BK-105,Harper,Nguyen,04/03/1985,X,3453,Employee Only,04/11/2021
+BK-106,Sofía,Müller,06/05/1985,F,5973,Emp + Child(ren),10/22/2021
+BK-107,Lucía,Müller,03/28/1990,X,3672,Family,07/01/2020
+BK-108,Dana,Wells,06/24/1996,F,5192,Emp + Spouse,01/26/2021
+BK-109,Inés,Muñoz,12/13/1977,F,2954,Employee Only,07/17/2012
+BK-110,Begoña,Peña,7-Nov-00,M,5709,Employee Only,02/08/2013
+BK-111,Greer,Grant,06/16/1978,X,6273,Emp + Child(ren),12/28/2021
+BK-112,José,Müller,1985-03-04,X,5449,Family,09/28/2022
+BK-113,María,Peña,02/28/1990,M,4829,Emp + Spouse,04/10/2018
+BK-114,Kai,Patel,07/03/1968,X,5677,Emp + Child(ren),03/25/2012
+BK-115,María,Martínez,10/13/1966,X,3072,Family,10/16/2020
+BK-116,Mateo,Jiménez,01/08/1997,X,5914,Family,06/24/2022
+BK-117,Sage,Nguyen,2-Aug-84,F,2916,Emp + Spouse,02/11/2014
+BK-118,Inés,Martínez,07/27/1973,X,4731,Emp + Spouse,10/28/2013
+BK-119,María,García,04/05/1980,F,6017,Emp + Child(ren),06/15/2019
+BK-120,Avery,Patel,03/05/1998,X,4559,Family,06/16/2014
+BK-121,Carmen,Müller,09/03/1978,F,4516,Emp + Child(ren),01/28/2019
+BK-122,José,Jiménez,05/22/1994,M,5820,Employee Only,01/14/2023
+BK-123,Sage,Foster,02/01/1987,F,4891,Employee Only,03/26/2023
+BK-124,Sofía,Martínez,25-Feb-75,M,3126,Emp + Child(ren),08/12/2022
+BK-125,Lucía,Hernández,11/25/1999,M,5768,Employee Only,02/17/2012
+BK-126,Blake,Grant,07/08/1974,F,5773,Emp + Spouse,01/28/2016
+BK-127,Álvaro,Hernández,02/26/1979,M,3730,Employee Only,01/05/2016
+BK-128,Inés,Peña,09/06/1967,M,4804,Employee Only,02/15/2024
+BK-129,Jordan,Foster,06/14/1994,M,4898,Emp + Spouse,05/01/2024
+BK-130,Begoña,García,05/15/1972,M,5063,Emp + Child(ren),04/17/2015
+BK-131,Carmen,Hernández,27-Jun-75,M,5299,Emp + Child(ren),12/07/2013
+BK-132,Blake,Shaw,08/08/1996,M,3824,Emp + Spouse,11/21/2024
+BK-133,Carmen,Jiménez,03/03/1974,X,2910,Family,01/15/2022
+BK-134,María,García,10/06/1976,F,4804,Emp + Spouse,09/15/2023
+BK-135,Quinn,Wells,02/24/1985,M,4389,Employee Only,10/12/2021
+BK-136,Begoña,García,07/05/2000,F,4656,Emp + Child(ren),07/21/2019
+BK-137,Begoña,Müller,10/05/1972,M,4281,Employee Only,09/20/2022
+BK-138,Kai,Nguyen,4-Aug-78,F,3742,Emp + Child(ren),12/08/2020
+BK-139,Álvaro,Martínez,11/12/1968,F,3310,Employee Only,10/08/2015
+BK-140,María,Müller,11/08/1967,F,4196,Emp + Spouse,11/23/2022
+BK-141,Finley,Brooks,09/27/1974,F,2853,Emp + Child(ren),05/11/2015
+BK-142,María,Müller,01/18/1968,F,6353,Emp + Child(ren),05/12/2020
+BK-143,Núria,Muñoz,08/02/1978,F,5187,Emp + Child(ren),04/20/2021
+BK-144,Morgan,Patel,08/21/1978,X,3569,Employee Only,07/23/2017
+BK-145,Begoña,Hernández,2-Nov-84,X,4729,Family,11/17/2016
+BK-146,Álvaro,Martínez,05/01/1967,X,5029,Family,06/17/2012
+BK-147,Cameron,Chen,07/02/1979,X,3549,Emp + Child(ren),05/20/2018
+BK-148,Lucía,Jiménez,01/26/1980,X,5116,Family,12/05/2018
+BK-149,Sofía,Peña,02/19/1988,F,3065,Emp + Child(ren),11/17/2022
+BK-150,Cameron,Chen,09/02/1993,M,2980,Employee Only,10/15/2019
+BK-151,Begoña,García,04/05/1988,F,5227,Emp + Child(ren),12/10/2016
+BK-152,María,Martínez,24-Jan-68,M,5686,Emp + Child(ren),09/23/2025
+BK-153,Elliot,Chen,06/04/1987,X,4666,Emp + Spouse,06/18/2013
+BK-154,Begoña,Núñez,09/10/1983,F,3825,Emp + Spouse,08/22/2022
+BK-155,Núria,Peña,02/27/1999,M,5145,Emp + Spouse,09/24/2022
+BK-156,Quinn,Grant,05/15/1984,M,4736,Emp + Spouse,07/28/2021
+BK-157,Begoña,Müller,01/09/1996,M,4774,Emp + Spouse,06/01/2020

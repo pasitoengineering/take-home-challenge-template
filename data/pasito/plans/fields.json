@@ -1,0 +1,54 @@
+[
+  {
+    "key": "plan_name",
+    "label": "Plan name",
+    "type": "string"
+  },
+  {
+    "key": "plan_type",
+    "label": "Plan type",
+    "type": "string"
+  },
+  {
+    "key": "deductible_individual",
+    "label": "Individual deductible",
+    "type": "money",
+    "unit": "usd"
+  },
+  {
+    "key": "deductible_family",
+    "label": "Family deductible",
+    "type": "money",
+    "unit": "usd"
+  },
+  {
+    "key": "oop_max_individual",
+    "label": "Individual out-of-pocket maximum",
+    "type": "money",
+    "unit": "usd"
+  },
+  {
+    "key": "oop_max_family",
+    "label": "Family out-of-pocket maximum",
+    "type": "money",
+    "unit": "usd"
+  },
+  {
+    "key": "pcp_copay",
+    "label": "Primary care copay",
+    "type": "money",
+    "unit": "usd"
+  },
+  {
+    "key": "specialist_copay",
+    "label": "Specialist copay",
+    "type": "money",
+    "unit": "usd"
+  },
+  {
+    "key": "coinsurance",
+    "label": "Coinsurance (member share)",
+    "type": "percent",
+    "unit": "percent"
+  }
+]
